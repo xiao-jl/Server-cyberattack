@@ -1,5 +1,5 @@
 # Server-cyberattack
-Testing environment using PHP + MySQL + Docker
+Testing environment using PHP + MySQL
 
 Due to time constraints and personal limitations, the project is currently in a low development stage. It will be continuously updated and maintained. The following has been developed so far:
 * auth
